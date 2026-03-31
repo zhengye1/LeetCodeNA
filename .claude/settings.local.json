@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile:*)",
+      "Bash(where mvn:*)",
+      "Bash(where mvn.cmd)",
+      "Read(//c/Program Files/**)",
+      "Read(//v/Coding/LeetCodeNA/$HOME/.sdkman/candidates/maven/*/bin/**)",
+      "Bash(cmd.exe /c \"where mvn\")",
+      "Bash(cmd.exe /c \"where mvn.cmd\")",
+      "Bash(gh auth:*)",
+      "Bash(cmd.exe /c \"gh auth status\" 2>&1)"
+    ]
+  }
+}
